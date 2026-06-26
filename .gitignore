@@ -1,0 +1,12 @@
+# AnyLogic runtime / local artifacts
+*.alp.autosave
+*.bak
+
+# Project database runtime files (keep db.script + db.properties)
+database/db.lck
+database/db.log
+database/db.tmp/
+
+# OS
+.DS_Store
+Thumbs.db
